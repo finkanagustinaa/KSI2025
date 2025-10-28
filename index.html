@@ -2,10 +2,24 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My Project</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World - Bootstrap</title>
+    <!-- Link ke Bootstrap CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <!-- Link ke CSS kustom (opsional) -->
+    <link href="style.css" rel="stylesheet">
 </head>
 <body>
-    <h1>Hello, World!</h1>
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6 text-center">
+                <h1 class="display-4 text-primary">Hello World</h1>
+                <p class="lead">Ini adalah halaman web sederhana menggunakan Bootstrap.</p>
+                <button class="btn btn-success">Klik Saya</button>
+            </div>
+        </div>
+    </div>
+    <!-- Script Bootstrap JS -->
+    <script src="js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
